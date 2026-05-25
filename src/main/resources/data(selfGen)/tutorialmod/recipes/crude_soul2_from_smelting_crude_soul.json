@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "group": "crude_soul",
+  "ingredient": {
+    "item": "tutorialmod:crude_soul"
+  },
+  "result": "tutorialmod:crude_soul2"
+}

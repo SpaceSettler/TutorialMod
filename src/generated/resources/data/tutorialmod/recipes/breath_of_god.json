@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:artificial_soul"
+    },
+    "$": {
+      "item": "minecraft:dragon_breath"
+    },
+    "?": {
+      "item": "minecraft:conduit"
+    }
+  },
+  "pattern": [
+    "#$#",
+    "$?$",
+    "#$#"
+  ],
+  "result": {
+    "item": "tutorialmod:breath_of_god"
+  },
+  "show_notification": true
+}

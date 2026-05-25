@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:artificial_soul"
+    },
+    "$": {
+      "item": "minecraft:magma_block"
+    },
+    "1": {
+      "item": "minecraft:netherite_helmet"
+    },
+    "2": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "3": {
+      "item": "minecraft:netherite_leggings"
+    },
+    "4": {
+      "item": "minecraft:netherite_boots"
+    }
+  },
+  "pattern": [
+    "#1#",
+    "2$3",
+    "#4#"
+  ],
+  "result": {
+    "item": "tutorialmod:fire_proof_rock"
+  },
+  "show_notification": true
+}

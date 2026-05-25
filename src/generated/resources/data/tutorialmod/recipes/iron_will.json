@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:iron_block"
+    },
+    "$": {
+      "item": "tutorialmod:refined_life_essence"
+    },
+    "1": {
+      "item": "minecraft:iron_helmet"
+    },
+    "2": {
+      "item": "minecraft:iron_chestplate"
+    },
+    "3": {
+      "item": "minecraft:iron_leggings"
+    },
+    "4": {
+      "item": "minecraft:iron_boots"
+    }
+  },
+  "pattern": [
+    "#1#",
+    "2$3",
+    "#4#"
+  ],
+  "result": {
+    "item": "tutorialmod:iron_will"
+  },
+  "show_notification": true
+}

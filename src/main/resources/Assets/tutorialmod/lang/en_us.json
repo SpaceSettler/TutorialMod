@@ -1,0 +1,30 @@
+{
+  "item.tutorialmod.iron_will": "Iron Will",
+  "item.tutorialmod.gold_supremacy": "Gold Supremacy",
+  "item.tutorialmod.hunter_cloak": "Hunter Cloak",
+  "item.tutorialmod.stalwart_defense": "Stalwart Defense",
+  "item.tutorialmod.fire_proof_rock": "Fire Proof Rock",
+  "item.tutorialmod.pseudodeification": "Pseudodeification",
+
+  "item.tutorialmod.essence_of_life": "Essence of Life",
+  "item.tutorialmod.refined_life_essence": "Refined Essence",
+  "item.tutorialmod.artificial_soul": "Artificial Soul",
+  "item.tutorialmod.breath_of_god": "Breath of God",
+
+  "block.tutorialmod.deepslate_essence_ore": "Deepslate Essence Ore",
+  "item.tutorialmod.crude_soul": "Crude Soul",
+  "item.tutorialmod.crude_soul2": "Crude Soul 2",
+  "item.tutorialmod.metal_detector": "Metal Detector",
+  "item.tutorialmod.strawberry": "Strawberry",
+
+  "block.tutorialmod.soul_block": "Block of Souls",
+  "block.tutorialmod.spice_block": "Block of Spice",
+  "block.tutorialmod.sound_block": "Sound Block",
+  "block.tutorialmod.spice_ore": "Spice Ore",
+  "block.tutorialmod.deepslate_spice_ore": "Deepslate Spice Ore",
+  "block.tutorialmod.nether_spice_ore": "Nether Spice Ore",
+  "block.tutorialmod.end_spice_ore": "End Spice Ore",
+
+  "creativetab.tutorial_tab": "Crude Soul Tab",
+  "tooltip.tutorialmod.metaldetector.tooltip": "Finds Valuables Underground"
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "###",
+        "###",
+        "###"
+    ],
+    "key": {
+        "#": {
+            "item": "tutorialmod:crude_soul"
+        }
+    },
+    "result": {
+        "item": "tutorialmod:soul_block"
+    }
+}

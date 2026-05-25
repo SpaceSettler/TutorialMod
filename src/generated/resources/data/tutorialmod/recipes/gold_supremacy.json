@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:gold_block"
+    },
+    "$": {
+      "item": "tutorialmod:refined_life_essence"
+    },
+    "1": {
+      "item": "minecraft:golden_helmet"
+    },
+    "2": {
+      "item": "minecraft:golden_chestplate"
+    },
+    "3": {
+      "item": "minecraft:golden_leggings"
+    },
+    "4": {
+      "item": "minecraft:golden_boots"
+    }
+  },
+  "pattern": [
+    "#1#",
+    "2$3",
+    "#4#"
+  ],
+  "result": {
+    "item": "tutorialmod:gold_supremacy"
+  },
+  "show_notification": true
+}

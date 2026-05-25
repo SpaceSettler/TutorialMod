@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:refined_life_essence"
+    },
+    "1": {
+      "item": "minecraft:leather_helmet"
+    },
+    "2": {
+      "item": "minecraft:leather_chestplate"
+    },
+    "3": {
+      "item": "minecraft:leather_leggings"
+    },
+    "4": {
+      "item": "minecraft:leather_boots"
+    }
+  },
+  "pattern": [
+    "#1#",
+    "2#3",
+    "#4#"
+  ],
+  "result": {
+    "item": "tutorialmod:hunter_cloak"
+  },
+  "show_notification": true
+}

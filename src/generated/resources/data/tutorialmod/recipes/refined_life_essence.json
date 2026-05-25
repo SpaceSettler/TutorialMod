@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:essence_of_life"
+    },
+    "$": {
+      "item": "minecraft:blaze_powder"
+    },
+    "?": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "pattern": [
+    "#$#",
+    "$?$",
+    "#$#"
+  ],
+  "result": {
+    "item": "tutorialmod:refined_life_essence"
+  },
+  "show_notification": true
+}

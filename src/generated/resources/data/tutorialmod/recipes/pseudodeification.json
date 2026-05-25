@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:artificial_soul"
+    },
+    "$": {
+      "item": "tutorialmod:breath_of_god"
+    },
+    "1": {
+      "item": "tutorialmod:hunter_cloak"
+    },
+    "2": {
+      "item": "tutorialmod:gold_supremacy"
+    },
+    "3": {
+      "item": "tutorialmod:stalwart_defense"
+    },
+    "4": {
+      "item": "tutorialmod:fire_proof_rock"
+    }
+  },
+  "pattern": [
+    "#1#",
+    "2$3",
+    "#4#"
+  ],
+  "result": {
+    "item": "tutorialmod:pseudodeification"
+  },
+  "show_notification": true
+}

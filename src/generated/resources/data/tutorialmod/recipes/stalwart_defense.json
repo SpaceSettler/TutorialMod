@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:artificial_soul"
+    },
+    "$": {
+      "item": "tutorialmod:iron_will"
+    },
+    "1": {
+      "item": "minecraft:diamond_helmet"
+    },
+    "2": {
+      "item": "minecraft:diamond_chestplate"
+    },
+    "3": {
+      "item": "minecraft:diamond_leggings"
+    },
+    "4": {
+      "item": "minecraft:diamond_boots"
+    }
+  },
+  "pattern": [
+    "#1#",
+    "2$3",
+    "#4#"
+  ],
+  "result": {
+    "item": "tutorialmod:stalwart_defense"
+  },
+  "show_notification": true
+}

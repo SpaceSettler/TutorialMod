@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:soul_sand"
+    },
+    "$": {
+      "item": "minecraft:echo_shard"
+    },
+    "?": {
+      "item": "tutorialmod:refined_life_essence"
+    }
+  },
+  "pattern": [
+    "#$#",
+    "$?$",
+    "#$#"
+  ],
+  "result": {
+    "item": "tutorialmod:artificial_soul"
+  },
+  "show_notification": true
+}

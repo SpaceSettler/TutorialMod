@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_crude_soul2": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tutorialmod:crude_soul2"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tutorialmod:crude_soul2_from_blasting_crude_soul2"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_crude_soul2",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tutorialmod:crude_soul2_from_blasting_crude_soul2"
+    ]
+  },
+  "sends_telemetry_event": false
+}

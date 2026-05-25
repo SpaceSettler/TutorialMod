@@ -1,0 +1,9 @@
+// 1.20.1	2026-05-23T23:26:52.9500218	Loot Tables
+e024d16ebbb725a7b6116771d13a26738d3b9c8c data/tutorialmod/loot_tables/blocks/deepslate_essence_ore.json
+db8626d7c0fd5f86663ebbe6242e2fefa1e7018e data/tutorialmod/loot_tables/blocks/deepslate_spice_ore.json
+b99ccfe5d770350edf9c43adfaedebe28403522c data/tutorialmod/loot_tables/blocks/end_spice_ore.json
+c77c1ecdfad093138865902ee413c61fd7cc83ad data/tutorialmod/loot_tables/blocks/nether_spice_ore.json
+7aaa0dd6ebd2dbc5ecf108a86e22454e79ff84f3 data/tutorialmod/loot_tables/blocks/soul_block.json
+4a8cfacccc2c162b32d7ced097c65185c5c5bc88 data/tutorialmod/loot_tables/blocks/sound_block.json
+9b1e4dd29b612f18c698286449ea6a084d6c4c35 data/tutorialmod/loot_tables/blocks/spice_block.json
+ab2c4579e18c3a8791c341084410765befb30ac5 data/tutorialmod/loot_tables/blocks/spice_ore.json

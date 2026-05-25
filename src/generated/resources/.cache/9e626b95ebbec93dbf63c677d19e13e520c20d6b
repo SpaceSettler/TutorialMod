@@ -1,0 +1,7 @@
+// 1.20.1	2026-05-23T23:26:52.9540216	Tags for minecraft:block mod id tutorialmod
+190e499dedd0d23c03880186fd46f6292a3e726b data/forge/tags/blocks/needs_netherite_tool.json
+85f7461394e4578fc5dbde49e76626aee9053715 data/minecraft/tags/blocks/mineable/pickaxe.json
+5df58bca61b210fb48d8c5757f69d87ec499b99c data/minecraft/tags/blocks/needs_diamond_tool.json
+9659fbb2f65c4095541acc4ab44aa8ccfb13d22a data/minecraft/tags/blocks/needs_iron_tool.json
+e36a175799c4dd9ec836acdde3d4627153f03440 data/minecraft/tags/blocks/needs_stone_tool.json
+ad34c5724d0770e3c02e90b5516eadb9131c5df7 data/tutorialmod/tags/blocks/metal_detector_valuables.json
