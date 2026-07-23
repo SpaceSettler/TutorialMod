@@ -1,168 +1,74 @@
 package net.Devon.tutorialmod.item.custom;
 
-import net.Devon.tutorialmod.item.ModItems;
-import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.player.Player;
+import com.google.common.collect.ImmutableMultimap;
+import com.google.common.collect.Multimap;
+import net.Devon.tutorialmod.util.ItemModifier;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.ai.attributes.Attribute;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.Level;
+import java.nio.charset.StandardCharsets;
+import java.util.Map;
+import java.util.UUID;
 
 public class SoulTypeItem extends Item {
-    public SoulTypeItem(Properties pProperties) {
+
+    //baseModifiers is the attributes that will be added to the player, effects are done elsewhere
+    //configMap and bonusMap hold all the stats to change on the player, bonusMap only on met conditions
+    private final Multimap<Attribute, AttributeModifier> baseModifiers;
+    private final Map<String, ItemModifier> configMap;
+    private final Map<String, ItemModifier> bonusMap;
+
+    public SoulTypeItem(Properties pProperties, String name, Map<String, ItemModifier> configMap, Map<String, ItemModifier> bonusMap) {
         super(pProperties);
-    }
+        this.configMap = configMap;
+        this.bonusMap = bonusMap;
 
+        //create an immutable map for the effects so that it doesn't change somehow
+        ImmutableMultimap.Builder<Attribute, AttributeModifier> builder = ImmutableMultimap.builder();
 
-    @Override //Each SoulTypeItem checks to see if it is in the players main or offhand. If it is, applies effects based on which item.
-    public void onInventoryTick(ItemStack stack, Level level, Player player, int slotIndex, int selectedIndex) {
-        if (!level.isClientSide) {
-            boolean holding = player.getMainHandItem() == stack || player.getOffhandItem() == stack;
+        for (Map.Entry<String, ItemModifier> entry : configMap.entrySet()) {
+            //for each attribute to change grab it and then collect corresponding attribute on player
+            //stuff into immutable map in end by way of the builder
+            String key = entry.getKey();
+            ItemModifier modifier = entry.getValue();
 
-            if (holding && stack.is(ModItems.IRON_WILL.get())) {
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DAMAGE_RESISTANCE,
-                        20,
-                        1,
-                        false, false
-                ));
-            }
-            if (holding && stack.is(ModItems.GOLD_SUPREMACY.get())) {
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DIG_SPEED,
-                        20,
-                        2,
-                        false, false
-                ));
-            }
-            if (holding && stack.is(ModItems.HUNTER_CLOAK.get())) {
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.MOVEMENT_SPEED,
-                        20,
-                        1,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.INVISIBILITY,
-                        20,
-                        0,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.NIGHT_VISION,
-                        20,
-                        0,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.LUCK,
-                        20,
-                        1,
-                        false, false
-                ));
-            }
-            if (holding && stack.is(ModItems.STALWART_DEFENSE.get())) {
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DAMAGE_RESISTANCE,
-                        20,
-                        2,
-                        false, false
-                ));
-                if (!player.hasEffect(MobEffects.ABSORPTION)){
-                    player.addEffect(new MobEffectInstance(
-                            MobEffects.ABSORPTION,
-                            500,
-                            2,
-                            false, false
-                    ));
-                }
+            if (modifier.value() == 0) continue;
 
-            }
-            if (holding && stack.is(ModItems.FIRE_PROOF_ROCK.get())) {
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.FIRE_RESISTANCE,
-                        20,
-                        0,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DAMAGE_RESISTANCE,
-                        20,
-                        1,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DAMAGE_BOOST,
-                        20,
-                        1,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DIG_SPEED,
-                        20,
-                        0,
-                        false, false
-                ));
-            }
-            if (holding && stack.is(ModItems.PSEUDODEIFICATION.get())) {
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DAMAGE_RESISTANCE,
-                        20,
-                        3,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DIG_SPEED,
-                        20,
-                        3,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.LUCK,
-                        20,
-                        2,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.DAMAGE_BOOST,
-                        20,
-                        3,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.NIGHT_VISION,
-                        20,
-                        0,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.FIRE_RESISTANCE,
-                        20,
-                        0,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.MOVEMENT_SPEED,
-                        20,
-                        2,
-                        false, false
-                ));
-                player.addEffect(new MobEffectInstance(
-                        MobEffects.ABSORPTION,
-                        20,
-                        0,
-                        false, false
-                ));
-                if (!player.hasEffect(MobEffects.REGENERATION)) {
-                    player.addEffect(new MobEffectInstance(
-                            MobEffects.REGENERATION,
-                            500,
-                            2,
-                            false, false
-                    ));
-                }
+            if (modifier.attribute().isPresent()) {
+                Attribute targetAttribute = modifier.attribute().get();
+
+                //each one has to have a unique identifier, doesn't matter what it is, it just needs to be unique
+                UUID UNIQUE_UUID = UUID.nameUUIDFromBytes((name + "_base_" + key).getBytes(StandardCharsets.UTF_8));
+
+                AttributeModifier vanillaModifier = new AttributeModifier(
+                        UNIQUE_UUID,
+                        "Mod item stat boost: " + key,
+                        modifier.value(),
+                        modifier.operation()
+                );
+                builder.put(targetAttribute, vanillaModifier);
             }
         }
-        super.onInventoryTick(stack, level, player, slotIndex, selectedIndex);
+
+        this.baseModifiers = builder.build();
+    }
+
+    public Map<String, ItemModifier> getConfigMap() {
+        return this.configMap;
+    }
+    //exposes the map to be used in getting the effects
+
+    @Override
+    public Multimap<Attribute, AttributeModifier> getAttributeModifiers(EquipmentSlot slot, ItemStack stack) {
+
+        if (slot == EquipmentSlot.OFFHAND) {
+            //if the soul item is in the offhand apply the effects, and attributes
+            return this.baseModifiers;
+        }
+
+        //make sure to return an empty map if no soul item, otherwise it will persist effects
+        return ImmutableMultimap.of();
     }
 }

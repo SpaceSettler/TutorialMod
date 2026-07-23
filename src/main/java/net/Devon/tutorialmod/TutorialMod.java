@@ -2,9 +2,14 @@ package net.Devon.tutorialmod;
 
 import com.mojang.logging.LogUtils;
 import net.Devon.tutorialmod.block.ModBlocks;
+import net.Devon.tutorialmod.entity.ModEntities;
+import net.Devon.tutorialmod.entity.client.BereftSoulRenderer;
 import net.Devon.tutorialmod.item.ModCreativeModTabs;
 import net.Devon.tutorialmod.item.ModItems;
+import net.Devon.tutorialmod.util.ModCommonConfigs;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.entity.EntityRenderer;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
@@ -22,6 +27,7 @@ import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
@@ -45,11 +51,12 @@ public class TutorialMod
         IEventBus modEventBus = context.getModEventBus();
 
 
-        //Next 3 lines add all modded creations to game register.
+        //Next 4 lines add all modded creations to game register.
         ModCreativeModTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModEntities.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
@@ -60,6 +67,9 @@ public class TutorialMod
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
+
+        //Register Config
+        ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, ModCommonConfigs.SPEC, "essence_of_infinity-common.toml");
 
     }
 
@@ -88,7 +98,7 @@ public class TutorialMod
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event)
         {
-
+            EntityRenderers.register(ModEntities.BEREFT_SOUL.get() , BereftSoulRenderer::new);
         }
     }
 }

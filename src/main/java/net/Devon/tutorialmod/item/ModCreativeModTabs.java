@@ -22,6 +22,19 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.REFINED_LIFE_ESSENCE.get());
                         pOutput.accept(ModItems.ARTIFICIAL_SOUL.get());
                         pOutput.accept(ModItems.BREATH_OF_GOD.get());
+                        pOutput.accept(ModItems.LIFE_ALLOY.get());
+
+                        pOutput.accept((ModItems.LIVING_HELMET.get()));
+                        pOutput.accept((ModItems.LIVING_CHESTPLATE.get()));
+                        pOutput.accept((ModItems.LIVING_LEGGINGS.get()));
+                        pOutput.accept((ModItems.LIVING_BOOTS.get()));
+                        pOutput.accept((ModItems.LIVING_SWORD.get()));
+                        pOutput.accept((ModItems.LIVING_PICKAXE.get()));
+                        pOutput.accept((ModItems.LIVING_AXE.get()));
+                        pOutput.accept((ModItems.LIVING_SHOVEL.get()));
+                        pOutput.accept((ModItems.LIVING_HOE.get()));
+
+                        pOutput.accept(ModItems.BEREFT_SOUL_SPAWN_EGG.get());
 
                         pOutput.accept(ModItems.IRON_WILL.get());
                         pOutput.accept(ModItems.GOLD_SUPREMACY.get());

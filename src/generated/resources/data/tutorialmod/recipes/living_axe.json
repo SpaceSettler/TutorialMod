@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tutorialmod:life_alloy"
+    },
+    "$": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "##",
+    "#$",
+    " $"
+  ],
+  "result": {
+    "item": "tutorialmod:living_axe"
+  },
+  "show_notification": true
+}

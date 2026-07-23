@@ -41,6 +41,8 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(ModItems.CRUDE_SOUL.get()), has(ModItems.CRUDE_SOUL.get()))
                 .save(pWriter);
 
+
+
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.REFINED_LIFE_ESSENCE.get())
                 .pattern("#$#")
                 .pattern("$?$")
@@ -67,6 +69,81 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('$', Items.DRAGON_BREATH)
                 .define('?', Items.CONDUIT)
                 .unlockedBy(getHasName(Items.DRAGON_BREATH), has(Items.DRAGON_BREATH))
+                .save(pWriter);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.LIFE_ALLOY.get())
+                        .requires(Items.IRON_INGOT)
+                        .requires(ModItems.ESSENCE_OF_LIFE.get())
+                        .unlockedBy(getHasName(ModItems.ESSENCE_OF_LIFE.get()), has(ModItems.ESSENCE_OF_LIFE.get()))
+                        .save(pWriter);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_HELMET.get())
+                .pattern("   ")
+                .pattern("###")
+                .pattern("# #")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_CHESTPLATE.get())
+                .pattern("# #")
+                .pattern("###")
+                .pattern("###")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_LEGGINGS.get())
+                .pattern("###")
+                .pattern("# #")
+                .pattern("# #")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_BOOTS.get())
+                .pattern("   ")
+                .pattern("# #")
+                .pattern("# #")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_SWORD.get())
+                .pattern("#")
+                .pattern("#")
+                .pattern("$")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .define('$',Items.STICK)
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_PICKAXE.get())
+                .pattern("###")
+                .pattern(" $ ")
+                .pattern(" $ ")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .define('$',Items.STICK)
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_AXE.get())
+                .pattern("##")
+                .pattern("#$")
+                .pattern(" $")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .define('$',Items.STICK)
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_SHOVEL.get())
+                .pattern("#")
+                .pattern("$")
+                .pattern("$")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .define('$',Items.STICK)
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
+                .save(pWriter);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.LIVING_HOE.get())
+                .pattern("##")
+                .pattern(" $")
+                .pattern(" $")
+                .define('#', ModItems.LIFE_ALLOY.get())
+                .define('$',Items.STICK)
+                .unlockedBy(getHasName(ModItems.LIFE_ALLOY.get()), has(ModItems.LIFE_ALLOY.get()))
                 .save(pWriter);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.IRON_WILL.get())

@@ -1,5 +1,6 @@
-// 1.20.1	2026-05-24T02:51:52.148639	Item Models: tutorialmod
+// 1.20.1	2026-07-22T01:17:55.0336602	Item Models: tutorialmod
 0e717839a1dd39253dad782b760dd1e275abd774 assets/tutorialmod/models/item/artificial_soul.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/tutorialmod/models/item/bereft_soul_spawn-egg.json
 2ccda9bd308e1eeccf444fe5e612b3c6f088ebe1 assets/tutorialmod/models/item/breath_of_god.json
 fafee83fc2bfc54a3b910369161623e4373584cf assets/tutorialmod/models/item/crude_soul.json
 7ddc5f4edafabddad1e7bb21a30759980087bebc assets/tutorialmod/models/item/crude_soul2.json
@@ -8,6 +9,16 @@ c57824519949b70c75eaeab9958939756db4d9a8 assets/tutorialmod/models/item/fire_pro
 c7b9d720d27e1181852b7909f864c38d6c93cd56 assets/tutorialmod/models/item/gold_supremacy.json
 dd1969f609d537815dada4745514d460dfc29fc6 assets/tutorialmod/models/item/hunter_cloak.json
 eab5a4311f3d490771804cd4f41665adedf6d845 assets/tutorialmod/models/item/iron_will.json
+bfce9992dc862c1512789b8c859b0ce7d639b464 assets/tutorialmod/models/item/life_alloy.json
+c91536b2fcac61758f2438e58c79cb46c259a7c2 assets/tutorialmod/models/item/living_axe.json
+857e313d89c7138904dac27a5a7fa688cc22da09 assets/tutorialmod/models/item/living_boots.json
+6531b0579a19c5d55e1968871d74d52e48be4517 assets/tutorialmod/models/item/living_chestplate.json
+80c417e7eab980c9b579bb4f3b11e4e18deeba04 assets/tutorialmod/models/item/living_helmet.json
+1ce79a2cb77fc45216fb60d3ca6b1819194304d2 assets/tutorialmod/models/item/living_hoe.json
+babdd7e8da26adbe8828c54050e873c0dd576360 assets/tutorialmod/models/item/living_leggings.json
+89a8b06c76dcfd855bcd245d6e60429d4ae2c412 assets/tutorialmod/models/item/living_pickaxe.json
+ba06843958a440e58e6ed606ab7dfcd2498b836d assets/tutorialmod/models/item/living_shovel.json
+f3039d6f369c760b3cbebb93d8fa7b007b639761 assets/tutorialmod/models/item/living_sword.json
 93719e53df04c62d91023fe733206eb93b7aac86 assets/tutorialmod/models/item/metal_detector.json
 d56de8e6898d1c12a15eca045badafe1947aa387 assets/tutorialmod/models/item/pine_cone.json
 4fa92014a8bd0e87c9677b7529ebe2cedfeae4eb assets/tutorialmod/models/item/pseudodeification.json
